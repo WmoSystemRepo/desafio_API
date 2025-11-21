@@ -1,0 +1,6 @@
+@CreditosConstituidos.Api_HostAddress = http://localhost:5183
+
+GET {{CreditosConstituidos.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

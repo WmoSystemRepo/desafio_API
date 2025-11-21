@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-CreditosConstituidos.Worker-4d6e3163-8ca9-44f8-b13f-751d967412a1</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CreditosConstituidos.Application\CreditosConstituidos.Application.csproj" />
+    <ProjectReference Include="..\CreditosConstituidos.Infrastructure\CreditosConstituidos.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
